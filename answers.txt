@@ -26,3 +26,10 @@ Daily Scrum (Stand-up)
 Sprint Review
 - Demo the working increment to stakeholders
 - Gather feedback and adjust the backlog/next priorities
+
+4. Differentiate between Epic, Story, Bug and Task issue types in JIRA
+
+An Epic represent a large outcome that is being expected in a service like a big new feature. Usually takes weeks to months.
+A story is a user-facing slice that delivers value. It points out things that a user would want to see. It has acceptance criteria. Takes about 1-3 days
+A bug is a defect in the code that breaks the expected user behavior and needs to be fixed.
+A Task issue is a non user-facing work with tech/config involved. Often used for implementation chores.
