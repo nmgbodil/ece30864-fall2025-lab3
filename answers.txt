@@ -7,3 +7,8 @@ It is also very adaptable to change. You can frequently add new sprints, stories
 Cons
 Agile methods require the Product Owner or other stakeholders to be available on different iterations and the team needs to be disciplined to update the scrum as things change.
 It may seem as red tape especially for small teams where fast paced development is required.
+
+2. Explain the role and responsibilities of the Scrum Master vs the Product owner
+
+The Scrum Master owns the process, coaches the team on SCrum, facilities, ceremonies, removes impediments and protects the focus.
+On the other hand the Product Owner owns the product - sets vision, manages and prioritizes the backlog, defines acceptance criteria, and accepts/rejects work.
