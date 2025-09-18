@@ -1,0 +1,9 @@
+1. What are some Pros and Cons of Agile Development (vs non-Agile)?
+
+Pros
+Agile development gives opportunity for transparency across all members in the team and constant tracking of the teams progress and what needs to be done.
+It is also very adaptable to change. You can frequently add new sprints, stories, bugs, and even block current stories. As priorities and timeline changes, it is very easy to make these changes.
+
+Cons
+Agile methods require the Product Owner or other stakeholders to be available on different iterations and the team needs to be disciplined to update the scrum as things change.
+It may seem as red tape especially for small teams where fast paced development is required.
