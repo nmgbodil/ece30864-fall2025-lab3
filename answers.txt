@@ -12,3 +12,17 @@ It may seem as red tape especially for small teams where fast paced development 
 
 The Scrum Master owns the process, coaches the team on SCrum, facilities, ceremonies, removes impediments and protects the focus.
 On the other hand the Product Owner owns the product - sets vision, manages and prioritizes the backlog, defines acceptance criteria, and accepts/rejects work.
+
+3. What are the 3 types of meetings that happen during a sprint cycle?
+
+Sprint Planning
+- Set a clear sprint goal
+- Select and size backlog items to fit the teams capacity
+
+Daily Scrum (Stand-up)
+- What was done since yesterdat and what are the next steps
+- Blockers or impedicments that need to be removed
+
+Sprint Review
+- Demo the working increment to stakeholders
+- Gather feedback and adjust the backlog/next priorities
